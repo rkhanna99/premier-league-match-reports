@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: premier-league-match-reports-backend
+Version: 0.1.0
+Summary: Backend services for automated Premier League match reports.
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: fastapi<1.0,>=0.115
+Requires-Dist: pydantic-settings<3.0,>=2.6
+Requires-Dist: sqlmodel<0.0.23,>=0.0.22
+Requires-Dist: uvicorn<1.0,>=0.32
+Provides-Extra: dev
+Requires-Dist: pytest<9.0,>=8.3; extra == "dev"
+
+# Backend
+
+Phase 1 defines the canonical match schema and persistence tables before any ingestion, analytics, or LLM services are introduced.
+
+Run the API locally after installing dependencies:
+
+```bash
+uvicorn app.main:app --reload
+```
+

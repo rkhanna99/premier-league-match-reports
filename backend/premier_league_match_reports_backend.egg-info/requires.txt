@@ -1,0 +1,7 @@
+fastapi<1.0,>=0.115
+pydantic-settings<3.0,>=2.6
+sqlmodel<0.0.23,>=0.0.22
+uvicorn<1.0,>=0.32
+
+[dev]
+pytest<9.0,>=8.3
