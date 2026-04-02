@@ -1,0 +1,176 @@
+{
+  "metadata": {
+    "match_id": "epl-2026-ars-che-001",
+    "provider": {
+      "provider": "manual",
+      "match_id": "fixture-001",
+      "raw_payload_path": null
+    },
+    "status": "finished",
+    "kickoff_time": "2026-03-01T17:30:00Z",
+    "competition": {
+      "competition": "Premier League",
+      "season": "2025-26",
+      "stage": null,
+      "round_name": null,
+      "matchday": 28
+    },
+    "venue": {
+      "name": "Emirates Stadium",
+      "city": "London"
+    },
+    "referee": "Michael Oliver",
+    "attendance": 60214
+  },
+  "home_team": {
+    "name": "Arsenal",
+    "short_name": "ARS",
+    "slug": "arsenal"
+  },
+  "away_team": {
+    "name": "Chelsea",
+    "short_name": "CHE",
+    "slug": "chelsea"
+  },
+  "score": {
+    "home": 2,
+    "away": 1
+  },
+  "lineups": {
+    "home": [
+      {
+        "player_id": "ars-7",
+        "player_name": "Bukayo Saka",
+        "position": "RW",
+        "shirt_number": 7,
+        "is_starting": true,
+        "is_captain": false,
+        "minutes_played": 90
+      },
+      {
+        "player_id": "ars-8",
+        "player_name": "Martin Odegaard",
+        "position": "AM",
+        "shirt_number": 8,
+        "is_starting": true,
+        "is_captain": true,
+        "minutes_played": 90
+      }
+    ],
+    "away": [
+      {
+        "player_id": "che-20",
+        "player_name": "Cole Palmer",
+        "position": "AM",
+        "shirt_number": 20,
+        "is_starting": true,
+        "is_captain": false,
+        "minutes_played": 90
+      },
+      {
+        "player_id": "che-8",
+        "player_name": "Enzo Fernandez",
+        "position": "CM",
+        "shirt_number": 8,
+        "is_starting": true,
+        "is_captain": true,
+        "minutes_played": 90
+      }
+    ]
+  },
+  "stats": [
+    {
+      "stat_key": "possession",
+      "display_name": "Possession",
+      "home_value": 58,
+      "away_value": 42,
+      "unit": "percent"
+    },
+    {
+      "stat_key": "shots",
+      "display_name": "Shots",
+      "home_value": 15,
+      "away_value": 9,
+      "unit": null
+    },
+    {
+      "stat_key": "shots_on_target",
+      "display_name": "Shots on Target",
+      "home_value": 6,
+      "away_value": 3,
+      "unit": null
+    },
+    {
+      "stat_key": "corners",
+      "display_name": "Corners",
+      "home_value": 8,
+      "away_value": 2,
+      "unit": null
+    }
+  ],
+  "events": [
+    {
+      "minute": 14,
+      "stoppage_minute": null,
+      "sort_order": 1,
+      "event_type": "goal",
+      "team_side": "home",
+      "team_name": "Arsenal",
+      "player_name": "Bukayo Saka",
+      "secondary_player_name": null,
+      "description": "Saka finished from close range.",
+      "raw_description": null
+    },
+    {
+      "minute": 44,
+      "stoppage_minute": null,
+      "sort_order": 2,
+      "event_type": "yellow_card",
+      "team_side": "away",
+      "team_name": "Chelsea",
+      "player_name": "Enzo Fernandez",
+      "secondary_player_name": null,
+      "description": "Booked for a late challenge.",
+      "raw_description": null
+    },
+    {
+      "minute": 61,
+      "stoppage_minute": null,
+      "sort_order": 3,
+      "event_type": "goal",
+      "team_side": "away",
+      "team_name": "Chelsea",
+      "player_name": "Cole Palmer",
+      "secondary_player_name": null,
+      "description": "Palmer curled in from the edge of the box.",
+      "raw_description": null
+    },
+    {
+      "minute": 79,
+      "stoppage_minute": null,
+      "sort_order": 4,
+      "event_type": "goal",
+      "team_side": "home",
+      "team_name": "Arsenal",
+      "player_name": "Martin Odegaard",
+      "secondary_player_name": null,
+      "description": "Odegaard restored the lead with a low finish.",
+      "raw_description": null
+    },
+    {
+      "minute": 90,
+      "stoppage_minute": 4,
+      "sort_order": 5,
+      "event_type": "full_time",
+      "team_side": null,
+      "team_name": null,
+      "player_name": null,
+      "secondary_player_name": null,
+      "description": "Full time at the Emirates.",
+      "raw_description": null
+    }
+  ],
+  "notes": [
+    "Manual seed payload for Phase 1 testing."
+  ]
+}

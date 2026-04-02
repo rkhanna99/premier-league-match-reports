@@ -109,9 +109,36 @@ class LineupPlayer(BaseModel):
     minutes_played: int | None = Field(default=None, ge=0, le=130)
 
 
+class TeamLineup(BaseModel):
+    model_config = ConfigDict(str_strip_whitespace=True)
+
+    manager_name: str = Field(min_length=1)
+    starters: list[LineupPlayer] = Field(default_factory=list)
+    bench: list[LineupPlayer] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def normalize_team_lineup(self) -> "TeamLineup":
+        self.starters = [player.model_copy(update={"is_starting": True}) for player in self.starters]
+        self.bench = [player.model_copy(update={"is_starting": False}) for player in self.bench]
+
+        player_names = [player.player_name.casefold() for player in self.starters + self.bench]
+        if len(player_names) != len(set(player_names)):
+            raise ValueError("team lineup players must be unique across starters and bench")
+
+        return self
+
+
 class MatchLineups(BaseModel):
-    home: list[LineupPlayer] = Field(default_factory=list)
-    away: list[LineupPlayer] = Field(default_factory=list)
+    home: TeamLineup
+    away: TeamLineup
+
+
+def _validate_finished_match_lineups(lineups: MatchLineups) -> None:
+    if len(lineups.home.starters) < 11:
+        raise ValueError("finished matches require at least 11 home starters")
+
+    if len(lineups.away.starters) < 11:
+        raise ValueError("finished matches require at least 11 away starters")
 
 
 class MatchStat(BaseModel):
@@ -146,7 +173,7 @@ class CanonicalMatch(BaseModel):
     home_team: TeamIdentity
     away_team: TeamIdentity
     score: Scoreline
-    lineups: MatchLineups = Field(default_factory=MatchLineups)
+    lineups: MatchLineups
     stats: list[MatchStat] = Field(default_factory=list)
     events: list[TimelineEvent] = Field(default_factory=list)
     notes: list[str] = Field(default_factory=list)
@@ -168,8 +195,17 @@ class CanonicalMatch(BaseModel):
         if len(stat_keys) != len(set(stat_keys)):
             raise ValueError("stat keys must be unique within a match")
 
+        if self.metadata.status == MatchStatus.FINISHED:
+            _validate_finished_match_lineups(self.lineups)
+
         return self
 
+    # Define a logging method for the CanonicalMatch model
+    def log_summary(self) -> str:
+        return (
+            f"Match {self.metadata.match_id}: {self.home_team.name} vs {self.away_team.name} "
+            f"on {self.metadata.kickoff_time.isoformat()} - Status: {self.metadata.status}"
+        )
 
 class ArtifactStat(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True)
@@ -218,7 +254,7 @@ class MatchArtifact(BaseModel):
     home_team: str = Field(min_length=1)
     away_team: str = Field(min_length=1)
     score: Scoreline
-    lineups: MatchLineups = Field(default_factory=MatchLineups)
+    lineups: MatchLineups
     stats: dict[str, ArtifactStat] = Field(default_factory=dict)
     timeline: list[TimelineEvent] = Field(default_factory=list)
     derived: MatchDerivedData = Field(default_factory=MatchDerivedData)
@@ -236,5 +272,15 @@ class MatchArtifact(BaseModel):
     def validate_artifact(self) -> "MatchArtifact":
         if self.home_team.casefold() == self.away_team.casefold():
             raise ValueError("home and away teams must be different")
-        return self
 
+        if self.status == MatchStatus.FINISHED:
+            _validate_finished_match_lineups(self.lineups)
+
+        return self
+    
+    # Define a logging method for the MatchArtifact model
+    def log_summary(self) -> str:
+        return (
+            f"Artifact for Match {self.match_id}: {self.home_team} vs {self.away_team} "
+            f"on {self.date.isoformat()} - Status: {self.status}"
+        )

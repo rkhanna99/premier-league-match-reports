@@ -17,10 +17,12 @@ from app.schemas.canonical_match import (
     MatchVenue,
     ProviderReference,
     Scoreline,
+    TeamLineup,
     TeamIdentity,
     TeamSide,
     TimelineEvent,
 )
+from app.schemas.ingestion import ManualIngestResult
 
 __all__ = [
     "ArticleSection",
@@ -40,10 +42,11 @@ __all__ = [
     "MatchStat",
     "MatchStatus",
     "MatchVenue",
+    "ManualIngestResult",
     "ProviderReference",
     "Scoreline",
+    "TeamLineup",
     "TeamIdentity",
     "TeamSide",
     "TimelineEvent",
 ]
-

@@ -1,0 +1,586 @@
+{
+  "match_id": "epl-2026-ars-che-001",
+  "competition": "Premier League",
+  "season": "2025-26",
+  "date": "2026-03-01",
+  "status": "finished",
+  "home_team": "Arsenal",
+  "away_team": "Chelsea",
+  "score": {
+    "home": 2,
+    "away": 1
+  },
+  "lineups": {
+    "home": {
+      "manager_name": "Mikel Arteta",
+      "starters": [
+        {
+          "player_id": null,
+          "player_name": "Raya",
+          "position": "GK",
+          "shirt_number": 1,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 90
+        },
+        {
+          "player_id": null,
+          "player_name": "William Saliba",
+          "position": "CB",
+          "shirt_number": 2,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 90
+        },
+        {
+          "player_id": null,
+          "player_name": "Piero Hincapie",
+          "position": "LB",
+          "shirt_number": 5,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 90
+        },
+        {
+          "player_id": null,
+          "player_name": "Gabriel",
+          "position": "CB",
+          "shirt_number": 6,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 90
+        },
+        {
+          "player_id": null,
+          "player_name": "Saka",
+          "position": "RW",
+          "shirt_number": 7,
+          "is_starting": true,
+          "is_captain": true,
+          "minutes_played": 90
+        },
+        {
+          "player_id": null,
+          "player_name": "Eze",
+          "position": "AM",
+          "shirt_number": 10,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 90
+        },
+        {
+          "player_id": null,
+          "player_name": "Jurrien Timber",
+          "position": "RB",
+          "shirt_number": 12,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 90
+        },
+        {
+          "player_id": null,
+          "player_name": "Gyokeres",
+          "position": "ST",
+          "shirt_number": 14,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 75
+        },
+        {
+          "player_id": null,
+          "player_name": "Trossard",
+          "position": "LW",
+          "shirt_number": 19,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 55
+        },
+        {
+          "player_id": null,
+          "player_name": "Zubimendi",
+          "position": "CM",
+          "shirt_number": 36,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 90
+        },
+        {
+          "player_id": null,
+          "player_name": "Rice",
+          "position": "CM",
+          "shirt_number": 41,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 75
+        }
+      ],
+      "bench": [
+        {
+          "player_id": null,
+          "player_name": "Mosquera",
+          "position": "DF",
+          "shirt_number": 3,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": null
+        },
+        {
+          "player_id": null,
+          "player_name": "Jesus",
+          "position": "FW",
+          "shirt_number": 9,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": null
+        },
+        {
+          "player_id": null,
+          "player_name": "Martinelli",
+          "position": "LW",
+          "shirt_number": 11,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": 35
+        },
+        {
+          "player_id": null,
+          "player_name": "Arrizabalaga",
+          "position": "GK",
+          "shirt_number": 13,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": null
+        },
+        {
+          "player_id": null,
+          "player_name": "Norgaard",
+          "position": "CM",
+          "shirt_number": 16,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": 15
+        },
+        {
+          "player_id": null,
+          "player_name": "Madueke",
+          "position": "RW",
+          "shirt_number": 20,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": null
+        },
+        {
+          "player_id": null,
+          "player_name": "Havertz",
+          "position": "AM",
+          "shirt_number": 29,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": 15
+        },
+        {
+          "player_id": null,
+          "player_name": "Calafiori",
+          "position": "DF",
+          "shirt_number": 33,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": null
+        },
+        {
+          "player_id": null,
+          "player_name": "Lewis-Skelly",
+          "position": "MF",
+          "shirt_number": 49,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": null
+        }
+      ]
+    },
+    "away": {
+      "manager_name": "Liam Rosenior",
+      "starters": [
+        {
+          "player_id": null,
+          "player_name": "Robert Sanchez",
+          "position": "GK",
+          "shirt_number": 1,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 90
+        },
+        {
+          "player_id": null,
+          "player_name": "Pedro Neto",
+          "position": "RW",
+          "shirt_number": 7,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 90
+        },
+        {
+          "player_id": null,
+          "player_name": "E. Fernandez",
+          "position": "CM",
+          "shirt_number": 8,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 85
+        },
+        {
+          "player_id": null,
+          "player_name": "C. Palmer",
+          "position": "AM",
+          "shirt_number": 10,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 85
+        },
+        {
+          "player_id": null,
+          "player_name": "Andrey Santos",
+          "position": "CM",
+          "shirt_number": 17,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 74
+        },
+        {
+          "player_id": null,
+          "player_name": "M. Sarr",
+          "position": "CB",
+          "shirt_number": 19,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 89
+        },
+        {
+          "player_id": null,
+          "player_name": "Joao Pedro",
+          "position": "ST",
+          "shirt_number": 20,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 90
+        },
+        {
+          "player_id": null,
+          "player_name": "J. Hato",
+          "position": "LB",
+          "shirt_number": 21,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 74
+        },
+        {
+          "player_id": null,
+          "player_name": "T. Chalobah",
+          "position": "CB",
+          "shirt_number": 23,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 90
+        },
+        {
+          "player_id": null,
+          "player_name": "R. James",
+          "position": "RB",
+          "shirt_number": 24,
+          "is_starting": true,
+          "is_captain": true,
+          "minutes_played": 90
+        },
+        {
+          "player_id": null,
+          "player_name": "M. Caicedo",
+          "position": "CM",
+          "shirt_number": 25,
+          "is_starting": true,
+          "is_captain": false,
+          "minutes_played": 90
+        }
+      ],
+      "bench": [
+        {
+          "player_id": null,
+          "player_name": "T. Adarabioyo",
+          "position": "CB",
+          "shirt_number": 4,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": 1
+        },
+        {
+          "player_id": null,
+          "player_name": "B. Badiashile",
+          "position": "CB",
+          "shirt_number": 5,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": null
+        },
+        {
+          "player_id": null,
+          "player_name": "L. Delap",
+          "position": "FW",
+          "shirt_number": 9,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": 5
+        },
+        {
+          "player_id": null,
+          "player_name": "F. Jorgensen",
+          "position": "GK",
+          "shirt_number": 12,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": null
+        },
+        {
+          "player_id": null,
+          "player_name": "M. Gusto",
+          "position": "RB",
+          "shirt_number": 27,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": 16
+        },
+        {
+          "player_id": null,
+          "player_name": "J. Acheampong",
+          "position": "DF",
+          "shirt_number": 34,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": null
+        },
+        {
+          "player_id": null,
+          "player_name": "Marc Guiu",
+          "position": "FW",
+          "shirt_number": 38,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": null
+        },
+        {
+          "player_id": null,
+          "player_name": "R. Lavia",
+          "position": "MF",
+          "shirt_number": 45,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": 16
+        },
+        {
+          "player_id": null,
+          "player_name": "A. Garnacho",
+          "position": "FW",
+          "shirt_number": 49,
+          "is_starting": false,
+          "is_captain": false,
+          "minutes_played": 5
+        }
+      ]
+    }
+  },
+  "stats": {
+    "possession": {
+      "home": 58,
+      "away": 42,
+      "unit": "percent"
+    },
+    "shots": {
+      "home": 15,
+      "away": 9,
+      "unit": null
+    }
+  },
+  "timeline": [
+    {
+      "minute": 20,
+      "stoppage_minute": null,
+      "sort_order": 0,
+      "event_type": "goal",
+      "team_side": "home",
+      "team_name": "Arsenal",
+      "player_name": "William Saliba",
+      "secondary_player_name": null,
+      "description": "Saliba scored from a corner.",
+      "raw_description": null
+    },
+    {
+      "minute": 45,
+      "stoppage_minute": null,
+      "sort_order": 0,
+      "event_type": "own_goal",
+      "team_side": "home",
+      "team_name": "Arsenal",
+      "player_name": "Piero Hincapie",
+      "secondary_player_name": null,
+      "description": "Hincapie turned a corner into his own net to level the match.",
+      "raw_description": null
+    },
+    {
+      "minute": 65,
+      "stoppage_minute": null,
+      "sort_order": 0,
+      "event_type": "goal",
+      "team_side": "home",
+      "team_name": "Arsenal",
+      "player_name": "Jurrien Timber",
+      "secondary_player_name": null,
+      "description": "Timber scored from a corner to restore Arsenal's lead.",
+      "raw_description": null
+    },
+    {
+      "minute": 70,
+      "stoppage_minute": null,
+      "sort_order": 0,
+      "event_type": "red_card",
+      "team_side": "away",
+      "team_name": "Chelsea",
+      "player_name": "Pedro Neto",
+      "secondary_player_name": null,
+      "description": "Pedro Neto was sent off for a bad tackle.",
+      "raw_description": null
+    }
+  ],
+  "derived": {
+    "momentum_summary": "Arsenal opened the scoring in the 20th minute. Arsenal regained control with the decisive goal in the 65th minute. Chelsea were reduced to 10 men when Pedro Neto was sent off in the 70th minute.",
+    "key_turning_points": [
+      "20': Saliba scored from a corner.",
+      "45': Hincapie turned a corner into his own net to level the match.",
+      "65': Timber scored from a corner to restore Arsenal's lead.",
+      "70': Pedro Neto was sent off for a bad tackle."
+    ],
+    "top_performers": [
+      "William Saliba",
+      "Jurrien Timber"
+    ],
+    "notable_facts": [
+      "Arsenal scored 3 times from corner situations.",
+      "Chelsea finished with 10 men after Pedro Neto was sent off."
+    ],
+    "metrics": [
+      {
+        "label": "Home manager",
+        "value": "Mikel Arteta",
+        "team_side": "home",
+        "player_name": null
+      },
+      {
+        "label": "Away manager",
+        "value": "Liam Rosenior",
+        "team_side": "away",
+        "player_name": null
+      },
+      {
+        "label": "Bench size",
+        "value": 9,
+        "team_side": "home",
+        "player_name": null
+      },
+      {
+        "label": "Bench size",
+        "value": 9,
+        "team_side": "away",
+        "player_name": null
+      },
+      {
+        "label": "Red cards",
+        "value": 0,
+        "team_side": "home",
+        "player_name": null
+      },
+      {
+        "label": "Red cards",
+        "value": 1,
+        "team_side": "away",
+        "player_name": null
+      }
+    ]
+  },
+  "chart_data": {
+    "stat_comparison": [
+      {
+        "x": "possession",
+        "y": 58,
+        "label": null,
+        "team_side": "home"
+      },
+      {
+        "x": "possession",
+        "y": 42,
+        "label": null,
+        "team_side": "away"
+      },
+      {
+        "x": "shots",
+        "y": 15,
+        "label": null,
+        "team_side": "home"
+      },
+      {
+        "x": "shots",
+        "y": 9,
+        "label": null,
+        "team_side": "away"
+      }
+    ],
+    "score_progression": [
+      {
+        "x": "20",
+        "y": 1,
+        "label": "1-0",
+        "team_side": "home"
+      },
+      {
+        "x": "20",
+        "y": 0,
+        "label": "1-0",
+        "team_side": "away"
+      },
+      {
+        "x": "45",
+        "y": 1,
+        "label": "1-1",
+        "team_side": "home"
+      },
+      {
+        "x": "45",
+        "y": 1,
+        "label": "1-1",
+        "team_side": "away"
+      },
+      {
+        "x": "65",
+        "y": 2,
+        "label": "2-1",
+        "team_side": "home"
+      },
+      {
+        "x": "65",
+        "y": 1,
+        "label": "2-1",
+        "team_side": "away"
+      }
+    ],
+    "discipline_timeline": [
+      {
+        "x": "70",
+        "y": 0,
+        "label": "0-1",
+        "team_side": "home"
+      },
+      {
+        "x": "70",
+        "y": 1,
+        "label": "0-1",
+        "team_side": "away"
+      }
+    ]
+  }
+}
